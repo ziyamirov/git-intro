@@ -1,2 +1,3 @@
 Hello from my feature branch!
 Extra line for merge
+Extra line for merge
